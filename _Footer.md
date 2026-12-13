@@ -1,0 +1,2 @@
+---
+[GitHub Deposu](https://github.com/AtaCanYmc/robo-market-search) · [PyPI](https://pypi.org/project/robo-market-search/) · [npm (`@robo-market-search/sdk`)](https://www.npmjs.com/package/@robo-market-search/sdk) · [Sürümler](https://github.com/AtaCanYmc/robo-market-search/releases) · [Sorun Bildir](https://github.com/AtaCanYmc/robo-market-search/issues) · [Apache-2.0](https://github.com/AtaCanYmc/robo-market-search/blob/main/LICENSE)
